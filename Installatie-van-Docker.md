@@ -102,4 +102,25 @@ Klik op `Finish`.
 
 - 4GB RAM geheugen.
 
+### Installatie
+
+Gebruik het installatieprogramma voor je specifieke distributie.
+
+Op Debian gebaseerde distributies (zoals Ubuntu en Kali Rolling) kan je dpkg gebruiken om het .deb bestand te installeren:
+
+```sh
+dpkg -i docker.deb
+```
+
+Op Redhat gebaseerde distrubties (zoals Fedora) kan je rpm gebruiken:
+
+```sh
+rpm -i docker.rpm
+```
+
+Je kan ook apt gebruiken om de installatie uit te voeren als je de repository van docker toevoegt. Op Kali Rolling is dit bijvoorbeeld:
+
+```sh
+sudo apt install -y docker.io
+```
 
