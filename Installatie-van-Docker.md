@@ -43,8 +43,6 @@ Je mag kiezen tussen WSL en Hyper-V om Docker op te installeren. Als het niet ui
 5. Vink het aan en druk op OK (of <kbd>Enter</kbd>).
 6. Wacht tot het installatieprogramma klaar is met de Windows componenten te installeren en herstart vervolgens.
 
-(Voor meer uitleg over het installeren van WSL 2, raadpleeg de [Microsoft documentatie](https://learn.microsoft.com/nl-be/windows/wsl/install).)
-
 #### Docker met Hyper-V
 
 1. Druk op <kbd>Win</kbd> + <kbd>R</kbd>.
@@ -65,16 +63,43 @@ Je mag kiezen tussen WSL en Hyper-V om Docker op te installeren. Als het niet ui
 
 ## Mac OS
 
+### Vereisten
+
 #### Software vereisten
 
 - Een van de 3 meest recente versies van Mac OS.
 
 #### Hardware vereisten
 
-- 4GB RAM geheugen
+- 4GB RAM geheugen.
 
+### Installatie
+
+1. Open `Docker.dmg` en sleep Docker naar de `Applications` map.
+2. Open Docker in de `Applications` map.
+3. Klik op `Accept` om door te gaan.
+4. Kies een van de opties:
+    - Use recommended settings (Vereist beheerderswachtwoord).
+    - Use advanced settings ([Meer informatie](https://docs.docker.com/desktop/settings/mac/#advanced)).
+
+Klik op `Finish`.
 
 
 ## Linux
 
-### Docker downloaden voor Linux
+### Vereisten
+
+#### Software vereisten
+
+- 64-bit kernel and CPU support for virtualization.
+- KVM virtualization support ([meer informatie](https://docs.docker.com/desktop/install/linux-install/#kvm-virtualization-support))
+- QEMU must be version 5.2 or later. 
+- systemd, init, system.
+- Gnome, KDE, of MATE Desktop omgeving.
+- Gnome ondersteund geen menubalk icoontjes. Hiervoor heb je een Gnome extensie nodig als [AppIndicator](https://extensions.gnome.org/extension/615/appindicator-support/).
+
+#### Hardware vereisten
+
+- 4GB RAM geheugen.
+
+
