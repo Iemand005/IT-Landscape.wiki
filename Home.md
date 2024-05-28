@@ -1,1 +1,1 @@
-Welcome to the IT-Lndscpe wiki!
+Welcome to the IT-Landscpe wiki!
