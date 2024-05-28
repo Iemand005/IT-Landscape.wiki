@@ -21,7 +21,7 @@ Docker images zijn kopïeen van Docker containers. Deze images zijn rauwe kopiee
 
 Dockerfile is the configuartie bestand voor docker.
 
-```lang-dockerfile
+```dockerfile
 RUN yarn install --production
 ```
 
