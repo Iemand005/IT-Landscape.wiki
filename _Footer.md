@@ -1,1 +1,1 @@
-Hallo &copy;Lasse Lauwerys
+Lasse Lauwerys &copy; 2024
