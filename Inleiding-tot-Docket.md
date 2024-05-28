@@ -22,12 +22,7 @@ Docker images zijn kopïeen van Docker containers. Deze images zijn rauwe kopiee
 Dockerfile is the configuartie bestand voor docker.
 
 ```sh
-[FROM](https://docs.docker.com/reference/dockerfile/#from) node:18-alpine
-[WORKDIR](https://docs.docker.com/reference/dockerfile/#workdir) /app
-[COPY](https://docs.docker.com/reference/dockerfile/#copy) . .
-[RUN](https://docs.docker.com/reference/dockerfile/#run) yarn install --production
-[CMD](https://docs.docker.com/reference/dockerfile/#cmd) ["node", "src/index.js"]
-[EXPOSE](https://docs.docker.com/reference/dockerfile/#expose) 3000
+RUN yarn install --production
 ```
 
 ### Docker Hub
