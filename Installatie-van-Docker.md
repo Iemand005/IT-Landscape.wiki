@@ -44,6 +44,16 @@ Alle downloads zijn ook beschikbaar in [het Docker download archief](https://dow
 
 ### Docker installeren met Hyper-V
 
+### Docker Desktop starten
+
+1. Klik op het zoek icoontje in de taakbalk en voer `Docker` in.
+
+![image](https://docs.docker.com/desktop/install/images/docker-app-search.png)
+
+2. Als u dit item te zien krijgt, klikt u er op of drukt u op <kbd>Enter</kbd>.
+3. Lees de voorwaarden en klik op `Accept` als u deze aanvaard. Anders mag u nu weggaan.
+
+
 ## Mac OS
 
 
