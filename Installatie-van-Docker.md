@@ -14,7 +14,7 @@ Alle downloads zijn ook beschikbaar in [het Docker download archief](https://dow
 
 ## Windows
 
-### Docker installeren met WSL2
+### Vereisten
 
 #### Software vereisten
 
@@ -30,8 +30,11 @@ Alle downloads zijn ook beschikbaar in [het Docker download archief](https://dow
 - 4GB RAM geheugen
 - Hardware virtualisatie in BIOS. ([meer informatie](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization))
 
+### Onderdelen inschakelen voor Docker
 
-#### WSL 2 aanzetten
+Je mag kiezen tussen WSL en Hyper-V om Docker op te installeren. Als het niet uit maakt mag je WSL 2 gebruiken.
+
+#### Docker met WSL 2
 
 1. Druk op <kbd>Win</kbd> + <kbd>R</kbd>.
 2. Typ `optionalfeatures`.
@@ -42,7 +45,14 @@ Alle downloads zijn ook beschikbaar in [het Docker download archief](https://dow
 
 (Voor meer uitleg over het installeren van WSL 2, raadpleeg de [Microsoft documentatie](https://learn.microsoft.com/nl-be/windows/wsl/install).)
 
-### Docker installeren met Hyper-V
+#### Docker met Hyper-V
+
+1. Druk op <kbd>Win</kbd> + <kbd>R</kbd>.
+2. Typ `optionalfeatures`.
+3. Druk op <kbd>Enter</kbd>.
+4. Zoek in de lijst naar Hyper-V.
+5. Vink het aan en druk op OK (of <kbd>Enter</kbd>).
+6. Wacht tot het installatieprogramma klaar is met de Windows componenten te installeren en herstart vervolgens.
 
 ### Docker Desktop starten
 
@@ -51,10 +61,17 @@ Alle downloads zijn ook beschikbaar in [het Docker download archief](https://dow
 ![image](https://docs.docker.com/desktop/install/images/docker-app-search.png)
 
 2. Als u dit item te zien krijgt, klikt u er op of drukt u op <kbd>Enter</kbd>.
-3. Lees de voorwaarden en klik op `Accept` als u deze aanvaard. Anders mag u nu weggaan.
-
+3. Lees de voorwaarden en klik op `Accept` als u deze aanvaard.
 
 ## Mac OS
+
+#### Software vereisten
+
+- Een van de 3 meest recente versies van Mac OS.
+
+#### Hardware vereisten
+
+- 4GB RAM geheugen
 
 
 
