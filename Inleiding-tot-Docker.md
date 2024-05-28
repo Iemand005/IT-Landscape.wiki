@@ -21,6 +21,9 @@ Docker images zijn kopïeen van Docker containers. Deze images zijn rauwe kopiee
 
 Dockerfile is the configuartie bestand voor docker.
 
+Uitleg over wat een Dockerfile is en hoe het wordt gebruikt om Docker-images aan te maken.
+Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver. Je mag hiervoor de Dockerfile van het voorbeeldproject gebruiken.
+
 ```dockerfile
 RUN yarn install --production
 ```
