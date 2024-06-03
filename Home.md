@@ -2,6 +2,7 @@
 
 ## Wat vind je hier
 
-* [Docker](../Docker)
-* CMS
-* etc;
+* [Collaboratietools](./Collaboratietools)
+* [CMS](./CMS)
+* [Databanken - Opdracht](./Databanken)
+* [CI/CD](./CI/CD)
