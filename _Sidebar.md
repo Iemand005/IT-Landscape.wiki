@@ -11,6 +11,6 @@
     5. ### [Docker Compose](Docker-Compose)
 * ## [CMS](./CMS)
 * ## [Databanken](./Databanken)
-* ## [CI/CD](./CI-CD)
+* ## [CI/CD](./CI‐CD)
 
 
