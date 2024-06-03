@@ -2,7 +2,8 @@
 
 ## Wat vind je hier
 
-* [Collaboratietools](./Collaboratietools)
-* [CMS](./CMS)
-* [Databanken - Opdracht](./Databanken)
-* [CI/CD](./CI/CD)
+* ### [Collaboratietools](./Collaboratietools)
+* ### [CMS](./CMS)
+* ### [Databanken](./Databanken)
+* ### [CI/CD](./CI/CD)
+
