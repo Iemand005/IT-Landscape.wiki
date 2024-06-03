@@ -1,6 +1,6 @@
 # [Home](./)
 
-1. ## [Collaboratietools](Collaboratietools)
+* ## [Docker](Collaboratietools)
     1. ### [Inleiding tot Docker](Inleiding-tot-Docker)
     2. ### [Installatie van Docker](Installatie-van-Docker)
         - #### [Installatie op Windows](Installatie-van-Docker#windows)
@@ -9,11 +9,8 @@
     3. ### [Basiscommando's](Basiscommando's)
     4. ### [Dockerfile](Dockerfile)
     5. ### [Docker Compose](Docker-Compose)
-
-
-
-### 1.1) Ding
-
-##  2) [CMS](CMS)
+* ## [CMS](./CMS)
+* ## [Databanken](./Databanken)
+* ## [CI/CD](./CI-CD)
 
 
