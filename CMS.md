@@ -105,8 +105,30 @@ Hier is een voorbeeld van onze start pagina op Wordpress:
 
 ![Welcome bij Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
 
-Laten we een pagina aanmaken voor onze website.
+#### Laten we een pagina aanmaken voor onze website.
 
 1. Klik aan de linker kant op `Pages` en vervolgens op `All Pages`:
 
 ![Nieuwe pagina maken](https://cdn.discordapp.com/attachments/1221401480226017342/1246012364369956915/image.png?ex=6662bff1&is=66616e71&hm=ba05bb633b87dab00c3c85eef0a859f83b6fd3ca12e785799614fb14502d49c1&)
+
+2. Hier zien we nu alle pagina's die op onze website staan. Vanboven links is een knop `Add New Page` die een nieuwe pagina toevoegt:
+
+![Nieuwe pagina maken](https://cdn.discordapp.com/attachments/1221401480226017342/1246012466765500476/image.png?ex=6662c009&is=66616e89&hm=e5b9dc1c82335829fda946cb1f86d37f864572c5efe085feb9702f8476a2ad7a&)
+
+#### Nu kunnen we direct beginnen met onze pagina aan te passen.
+
+![Nieuwe pagina kan aangepast worden](https://cdn.discordapp.com/attachments/1221401480226017342/1246012798048403506/image.png?ex=6662c058&is=66616ed8&hm=e7be93a1eeb8254428f38fa135c7a575c0756dbf2b990ef6223d09ffcd4c3651&)
+
+Je kunt op de tekst velden klikken en typen om hier text te plaatsen.
+
+Er zijn ook knoppen om meer opmaak te kiezen voor je tekst:
+
+![knoppen en zo](https://cdn.discordapp.com/attachments/1221401480226017342/1246012733686550538/image.png?ex=6662c049&is=66616ec9&hm=ed1c920ab0d2a1d9c997c45c569da40f7cc2c98b658047e3f9129a8c5720946f&)
+
+Je ziet ook een zwart plus tekentje rechts onder het tekst blok.
+
+Klik hierop om meer opties te krijgen voor nieuwe componenten:
+
+![Blokken](https://cdn.discordapp.com/attachments/1221401480226017342/1246012872539242506/image.png?ex=6662c06a&is=66616eea&hm=2603dfb4f704ed2ab612fb2709057a8a842096be75a698452ae3dd8a59a75949&)
+
+
