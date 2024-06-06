@@ -15,6 +15,12 @@ mongodb stappen en een beheerderstaak zoals het nemen van ee backup.
 
 ## Wordpress
 
+### Installatie
+
+1. Maak een nieuwe map aan voor de configuratie van Wordpress. Je mag zelf de naam en locatie kiezen.
+
+2. Maak in deze nieuwe map een nieuw bestand aan genaamd `dockercompose.yaml` en plaats hierin de volgende configuratie:
+
 ```yaml
 services:
   # Database
@@ -64,5 +70,10 @@ networks:
 volumes:
   db_data:
 ```
+
+4. Nu gaan we een container maken met deze configuratie. Open een terminal (`cmd`, `wt`, `powershell`, `bash`, ...) in de map aangemaakt in [stap 1](#Installatie)
+
+```cmd
+docker compose up -d
 
 ![Welcome to Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
