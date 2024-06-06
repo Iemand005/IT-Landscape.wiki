@@ -71,7 +71,7 @@ volumes:
   db_data:
 ```
 
-4. Nu gaan we een container maken met deze configuratie. Open een terminal (`cmd`, `wt`, `powershell`, `bash`, ...) in de map aangemaakt in [stap 1](#Installatie)
+4. Nu gaan we een container maken met deze configuratie. Open een terminal (`cmd`, `wt`, `powershell`, `bash`, ...) in de map aangemaakt in [stap 1](#installatie)
 
 ```cmd
 docker compose up -d
@@ -81,16 +81,32 @@ docker compose up -d
 
 ![De container is aangemaakt en zichtbaar in Docker Desktop](https://cdn.discordapp.com/attachments/1221401480226017342/1246015405474971690/image.png?ex=6662c2c6&is=66617146&hm=9a144b76a9bf4aa41e9aee11a64a066e2943624da86179260e38276e2a2ec72a&)
 
-6. Open de lokale Wordpress admin website in een browser door naar http://localhost:8000/wp-admin te gaan.
+### Wordpress configuratie
 
-7. Dit opent een website waar je de Wordpress website kan initialiseren. Kies hier om te beginnen een taal:
+1. Open de lokale Wordpress admin website in een browser door naar http://localhost:8000/wp-admin te gaan.
+
+2. Dit opent een website waar je de Wordpress website kan initialiseren. Kies hier om te beginnen een taal:
 
 ![Kies een taal voor Wordpress](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/11/WordPress-installation-window-asking-the-user-to-choose-the-default-language.webp)
 
-8. Vervolgens maak je het administrator account aan waarmee jij de website zal beheren. Zorg zeker dat je het wachtwoord goed bewaard:
+3. Vervolgens maak je het administrator account aan waarmee jij de website zal beheren. Zorg zeker dat je het wachtwoord goed bewaard:
 
 ![Maak een account](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/11/WordPress-installation-window-asking-user-to-enter-website-title-username-password-and-email-address.webp)
 
+4. Tot slot krijg je nog een boodschap te zoen dat het gelukt is:
 
+![Success!](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/11/Last-step-of-WordPress-installation.-It-displays-the-newly-created-username.webp)
+
+### Wordpress gebruiken
+
+Nu gaan we kijken hoe Wordpress werkt.
+
+Hier is een voorbeeld van onze start pagina op Wordpress:
 
 ![Welcome bij Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
+
+Laten we een pagina aanmaken voor onze website.
+
+1. Klik aan de linker kant op `Pages` en vervolgens op `All Pages`:
+
+![Nieuwe pagina maken](https://cdn.discordapp.com/attachments/1221401480226017342/1246012364369956915/image.png?ex=6662bff1&is=66616e71&hm=ba05bb633b87dab00c3c85eef0a859f83b6fd3ca12e785799614fb14502d49c1&)
