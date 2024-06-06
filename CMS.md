@@ -9,6 +9,10 @@ Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 Voeg screenshots toe waarbij je de stappen aantoont.
 Voeg ook een screenshot toe met het eindresultaat.
 
+screenchots proces en eindresultaat
+
+mongodb stappen en een beheerderstaak zoals het nemen van ee backup.
+
 ## Wordpress
 
 ```yaml
