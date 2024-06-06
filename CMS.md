@@ -75,5 +75,22 @@ volumes:
 
 ```cmd
 docker compose up -d
+```
 
-![Welcome to Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
+5. Je mag eens kijken in Docker Desktop, daar zou nu een container moeten aangemaakt zijn voor Wordpress:
+
+![De container is aangemaakt en zichtbaar in Docker Desktop](https://cdn.discordapp.com/attachments/1221401480226017342/1246015405474971690/image.png?ex=6662c2c6&is=66617146&hm=9a144b76a9bf4aa41e9aee11a64a066e2943624da86179260e38276e2a2ec72a&)
+
+6. Open de lokale Wordpress admin website in een browser door naar http://localhost:8000/wp-admin te gaan.
+
+7. Dit opent een website waar je de Wordpress website kan initialiseren. Kies hier om te beginnen een taal:
+
+![Kies een taal voor Wordpress](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/11/WordPress-installation-window-asking-the-user-to-choose-the-default-language.webp)
+
+8. Vervolgens maak je het administrator account aan waarmee jij de website zal beheren. Zorg zeker dat je het wachtwoord goed bewaard:
+
+![Maak een account](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2019/11/WordPress-installation-window-asking-user-to-enter-website-title-username-password-and-email-address.webp)
+
+
+
+![Welcome bij Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
