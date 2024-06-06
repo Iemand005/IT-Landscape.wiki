@@ -65,3 +65,4 @@ volumes:
   db_data:
 ```
 
+![Welcome to Wordpress!](https://cdn.discordapp.com/attachments/1221401480226017342/1246012270690177107/image.png?ex=6662bfdb&is=66616e5b&hm=3dafc941c7264833cd8fb90c9b6e6b9e5f00f5b4b5f620d6ad65dcfc6952ae95&)
