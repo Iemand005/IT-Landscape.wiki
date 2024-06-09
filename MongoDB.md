@@ -93,7 +93,7 @@ docker compose up
 
 ### Starten en stoppen
 
-Dit doe je met de [basiscommando's](basiscommando's)
+Dit doe je met de [basiscommando's](basiscommando's#stop-het-uitvoeren-van-een-container)
 
 ### Een backup maken van je database
 
