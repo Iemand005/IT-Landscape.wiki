@@ -2,12 +2,12 @@
 
 ## Docker
 
-### [Inleiding tot Docker](Inleiding-tot-Docker) - Wat is docker? Hoe werkt het? Waarvoor dient het?
+### [Inleiding tot Docker](Inleiding-tot-Docker)
 
-### [Installatie van Docker](Installatie-van-Docker) - Hoe moet je Docker installeren op Windows, Mac OS of Linux?
+### [Installatie van Docker](Installatie-van-Docker)
 
-### [Basiscommando's](Basiscommando's) - Wat zijn de commando's die je nodig hebt voor Docker?
+### [Basiscommando's](Basiscommando's)
 
-### [Dockerfile](Dockerfile) - Wat is Dockerfile, waarvoor dient het en hoe gebruik je het?
+### [Dockerfile](Dockerfile)
 
-### [Docker Compose](Docker-Compose) - Wat is Docker Compose en hoe werkt het?
+### [Docker Compose](Docker-Compose)
