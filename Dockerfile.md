@@ -17,7 +17,11 @@ CMD ["node", "src/index.js"]
 ## Uitleg over wat dit bestand doet
 
 `FROM` - Dit commando geeft aan welke Docker image gebruikt moet worden. In het voorbeeld word Node 18 gebruikt met als Linux distributie Alpine.
+
 `WORKDIR` - Dit commando geeft aan dat de volgende commando's uitgevoerd zullen worden vanuit de opgegeven map (`/app`)
+
 `COPY` - Kopieert de bestanden van de root naar WORKDIR, dus van `/` naar `/app`
+
 `RUN` - Voert een shell commando uit. In het voorbeeld worden met Yarn de Node packages gedownload voor productie.
+
 `CMD` - Stelt het commando in dat uitgevoerd word om de container te starten.
