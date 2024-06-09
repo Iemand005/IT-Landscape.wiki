@@ -1,6 +1,6 @@
-# Databanken - MongoDB
+# MongoDB
 
-Voor het databank gedeelte van IT Landscape gaan jullie via Docker Compose een MongoDB databank opzetten en beheren. Alle stappen die jullie volgen documenteren jullie in de Wiki van jullie Github Project.
+![MongoDB Logo](https://webimages.mongodb.com/_com_assets/cms/kuyjf3vea2hg34taa-horizontal_default_slate_blue.svg)
 
 ## Wat is MongoDB
 
@@ -42,11 +42,23 @@ In BSON word de data structuur afgesloten met nog een null terminator in plaats 
 
 ## MongoDB installeren
 
-### Vereisten
+### Installatie instructies (manueel)
 
-- [Docker](Docker) met Docker Compose
+1. Haal de mongo image op
 
-### Installatie instructies
+```cmd
+docker pull mongo
+```
+
+2. Maak de container aan op basis van de `mongo` image en voer deze uit met toegang tot poort 27017 (standaard poort voor MongoDB)
+
+```cmd
+docker run --name MongoDB -p 27017:27017 -d mongo
+```
+
+3. 
+
+### Installatie instructies (Docker Compose)
 
 We gaan een MongoDB uitvoeren in een Docker container.
 
@@ -77,3 +89,4 @@ volumes:
 ### Een backup maken van je database
 
 Je kan een backup maken met `mongod` of `mongodump`
+
