@@ -61,5 +61,5 @@ RUN yarn install --production
 
 ### Docker Hub
 
-Docker Hub ja
+Docker Hub is een repository voor docker images.
 
