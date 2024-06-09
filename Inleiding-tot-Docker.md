@@ -53,9 +53,7 @@ Docker images zijn kopïeen van [Docker containers](#Containers). Deze images zi
 Dockerfile is een configuartie bestand voor docker.
 Het kan een lijst van instructies en commando's bevatten.
 
-```dockerfile
-RUN yarn install --production
-```
+[Meer info over Dockerfile](Dockerfile)
 
 ### Docker Hub
 
