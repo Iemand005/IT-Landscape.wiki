@@ -1,6 +1,5 @@
 ## Wordpress
-
-![Wordpress Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Wordpress-Logo.svg/1200px-Wordpress-Logo.svg.png)
+<img alt="Wordpress Logo" width=64 src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Wordpress-Logo.svg/1200px-Wordpress-Logo.svg.png">
 
 ### Installatie
 
