@@ -19,5 +19,5 @@
         - #### [Manuele installatie](MongoDB#installatie-instructies-manueel)
         - #### [Installatie met Docker Compose](MongoDB#installatie-instructies-docker-compose)
 * ## [CI/CD](ci‐cd)
-
+    1. ### [Pipeline opzetten](CI-CD#cicd-pipeline-opzetten)
 
