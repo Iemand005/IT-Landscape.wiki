@@ -20,7 +20,9 @@ Omdat BSON en JSON eigenlijk dezelfde structuur hebben kan data gemakkelijk vert
 
 ### BSON en JSON
 
-In JSON moet het document gelezen worden van open haakje tot gesloten haakje om het begin en einde aan te duiden tussen stukken data. Zo weet de computer niet direct wanneer de data structuur begint en eindigt.
+In JSON moet het document gelezen worden van open haakje tot gesloten haakje om het begin en einde aan te duiden tussen stukken data. Zo weet de computer niet direct wanneer de data structuur begint en eindigt en ook niet hoe lang de data is zonder het eerst helemaal te lezen, wat veel trager is.
+
+Door de lengte op voorhand te weten kan je veel sneller zoeken door grote databases en naar specifieke offsets springen om data op te halen zonder alles in het geheugen te moeten laden. Hierdoor kunnen de databases veel groter worden en ook nog eens sneller zijn door BSON te gebruiken in plaats van JSON.
 
 BSON heeft in plaats van haakjes aan het begin van elk stuk data een getal van 4 bytes (little endian) wat aangeeft hoe groot het stuk data is. Deze lengte telt enkel de data, de eerst 4 bytes voor de lengte, de 5de byte voor het type en de laatste byte van de gehele structuur (null terminator) worden niet meegerekend in de data lengte.
 
@@ -39,5 +41,7 @@ In BSON zijn deze keys en values aangeduid door de key direct na de type byte en
 In BSON word de data structuur afgesloten met nog een null terminator in plaats van een gesloten gekruld haakje `}`
 
 ## 2. MongoDB installeren
+
+
 
 ## 3. MongoDB beheren
