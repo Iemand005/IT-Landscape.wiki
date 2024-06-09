@@ -1,6 +1,6 @@
 # [Home](./)
 
-* ## [Docker](Collaboratietools)
+* ## [Docker](Docker)
     1. ### [Inleiding tot Docker](Inleiding-tot-Docker)
     2. ### [Installatie van Docker](Installatie-van-Docker)
         - #### [Installatie op Windows](Installatie-van-Docker#windows)
