@@ -50,10 +50,8 @@ Docker images zijn kopïeen van [Docker containers](#Containers). Deze images zi
 
 ### Dockerfile
 
-Dockerfile is the configuartie bestand voor docker.
-
-Uitleg over wat een Dockerfile is en hoe het wordt gebruikt om Docker-images aan te maken.
-Voorbeeld Dockerfile met eenvoudige instructies, zoals het bouwen van een image met een eenvoudige webserver. Je mag hiervoor de Dockerfile van het voorbeeldproject gebruiken.
+Dockerfile is een configuartie bestand voor docker.
+Het kan een lijst van instructies en commando's bevatten.
 
 ```dockerfile
 RUN yarn install --production
