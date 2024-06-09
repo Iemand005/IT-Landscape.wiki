@@ -1,8 +1,5 @@
 # Inleiding tot Docker
-
-> Korte uitleg over wat Docker is en waarom het wordt gebruikt.
-> Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
-
+<img alt="Docker Logo" src="https://www.docker.com/wp-content/uploads/2023/08/logo-guide-logos-1.svg">
 ## Wat is Docker
 
 Docker is een container systeem wat kan draaien op een hypervisor of virtuele machine.
