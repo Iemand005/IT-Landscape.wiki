@@ -4,7 +4,7 @@
 
 Docker Compose kan met behulp van configuratie bestanden containers automatisch downloaden en uitvoeren met bepaalde configuraties. Het kan zelfs meerdere containers samen aanmaken en deze samen uitvoeren.
 
-## Voorbeeld van `docker-compose.yaml`
+## Voorbeeld van `compose.yaml`
 
 ```yaml
 services:
