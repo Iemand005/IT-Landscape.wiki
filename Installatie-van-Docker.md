@@ -52,6 +52,24 @@ Je mag kiezen tussen WSL en Hyper-V om Docker op te installeren. Als het niet ui
 5. Vink het aan en druk op OK (of <kbd>Enter</kbd>).
 6. Wacht tot het installatieprogramma klaar is met de Windows componenten te installeren en herstart vervolgens.
 
+### Installatie
+
+1. Open `Docker Desktop Installer.exe`
+<img width="232" alt="image" src="https://github.com/Iemand005/IT-Landscape/assets/65569591/6cb651af-8bbb-4f52-8b65-cb57051422e3">
+
+2. Klik op `OK`
+
+<img width="531" alt="image" src="https://github.com/Iemand005/IT-Landscape/assets/65569591/cde81f80-72a6-40fb-b25d-d0609b261e56">
+
+3. Wacht tot de installatie voltooid is.
+
+<img width="531" alt="image" src="https://github.com/Iemand005/IT-Landscape/assets/65569591/a1bbe738-a3aa-4605-916d-93ed08712c8a">
+
+4. Nadat de installatie voltooid is moet je opnieuw opstarten om de installatie af te ronden.
+
+<img width="531" alt="image" src="https://github.com/Iemand005/IT-Landscape/assets/65569591/6c7eb2cb-9e16-4730-bd7c-90079be46952">
+
+
 ### Docker Desktop starten
 
 1. Klik op het zoek icoontje in de taakbalk en voer `Docker` in.
