@@ -2,8 +2,42 @@
 
 Voor het databank gedeelte van IT Landscape gaan jullie via Docker Compose een MongoDB databank opzetten en beheren. Alle stappen die jullie volgen documenteren jullie in de Wiki van jullie Github Project.
 
-## 1. [Wat is MongoDB](Wat-is-MongoDB)
+## 1. Wat is MongoDB
 
-## 2. [MongoDB installeren](MongoDB-installeren)
+MongoDB is database software die een vorm van NoSQL (Not only SQL) is.
 
-## 3. [MongoDB beheren](MongoDB-beheren)
+MongoDB gebruikt niet SQL als taal, maar je kan ermee communiceren met JavaScript. Sinds 2013 gebruikt MongoDB ook de JavaScript v8 engine van Chromium.
+
+De structuur van hoe MongoDB gegevens opslaat is gelijkaardig aan JSON. Intern word alles als BSON opgeslagen.
+
+### Wat is BSON
+
+BSON is een meer binair gerichte representatie van JSON met wat extra uitbreidingen.
+
+Zo heeft BSON ondersteuning voor het duidelijker opslaan van data types door een byte toe te wijzen die het type data aangeeft.
+
+Omdat BSON en JSON eigenlijk dezelfde structuur hebben kan data gemakkelijk vertaald worden van de ene naar de andere. Dit laat ons dus die data in Javascript gebruiken omdat deze super gemakkelijk van BSON naar een JSON object kan worden vertaald en rechtstreeks in Javascript gebruikt kan worden.
+
+### BSON en JSON
+
+In JSON moet het document gelezen worden van open haakje tot gesloten haakje om het begin en einde aan te duiden tussen stukken data. Zo weet de computer niet direct wanneer de data structuur begint en eindigt.
+
+BSON heeft in plaats van haakjes aan het begin van elk stuk data een getal van 4 bytes (little endian) wat aangeeft hoe groot het stuk data is. Deze lengte telt enkel de data, de eerst 4 bytes voor de lengte, de 5de byte voor het type en de laatste byte van de gehele structuur (null terminator) worden niet meegerekend in de data lengte.
+
+JSON kan datatypes onderscheiden tussen string, number en boolean:
+
+- strings zijn altijd geschreven als `"hey"` met a aanhalingstekens om aan te geven dat het een string is.
+- numbers zijn alle numerieke karakters zonder aanhalingstekens `100`.
+- booleans zijn ofwel `true` of `false`, zonder aanhalingstekens.
+
+In BSON is dit strict aangegeven met een nummer (als een enumerator). Zo kan de data als rauwe bytes geschreven worden zonder extra transformaties om het leesbaar te maken. 
+
+In JSON heb je een key en een value, aangeduid als `key: value`, bijvoorbeeld: `"greeting": "hello"`, waarbij de key greeting is en de value een string hello is. Meerdere key-value paren worden onderscheiden met een komma (`,`).
+
+In BSON zijn deze keys en values aangeduid door de key direct na de type byte en afgesloten met een null terminator (\x00)
+
+In BSON word de data structuur afgesloten met nog een null terminator in plaats van een gesloten gekruld haakje `}`
+
+## 2. MongoDB installeren
+
+## 3. MongoDB beheren
