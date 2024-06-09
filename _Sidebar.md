@@ -1,4 +1,4 @@
-# [Home]()
+# [Home](./)
 
 * ## [Docker](docker)
     1. ### [Inleiding tot Docker](inleiding-tot-docker)
