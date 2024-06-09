@@ -9,8 +9,8 @@
     3. ### [Basiscommando's](Basiscommando's)
     4. ### [Dockerfile](Dockerfile)
     5. ### [Docker Compose](Docker-Compose)
-* ## [CMS](./CMS)
-* ## [Databanken](./Databanken)
+* ## [Wordpress](./Wordpress)
+* ## [MongoDB](./MongoDB)
 * ## [CI/CD](./CI‐CD)
 
 
