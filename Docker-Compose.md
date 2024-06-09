@@ -20,9 +20,13 @@ De officiele extensie is `yaml`, maar mensen gebruiken soms ook `yml` omdat Wind
 
 ## Hoe voer je Docker Compose uit
 
-Om Dcoker Compose uit te voeren gebruik je het volgende commando:
+1. Open de map waarin docker-compose.yaml zich bevindt in een terminal.
+2. Voer het volgende commando uit:
 
 ```cmd
 docker-compose up
 ```
 
+3. Nu kun je kijken in Docker Desktop of met de basiscommando's om te zien of je containers aangemaakt zijn.
+
+![Docker containers active bro](https://cdn.discordapp.com/attachments/1221401480226017342/1246015405474971690/image.png?ex=66676006&is=66660e86&hm=be2d85f719f428e8d2e7db86e5f5e09c88a91d20e8cd134d9a639e1e805fe467&)
