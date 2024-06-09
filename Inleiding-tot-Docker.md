@@ -46,7 +46,7 @@ De container beheerder, zoals Docker, gaat dus elk programma als een aparte gebr
 
 ### Images
 
-Docker images zijn kopïeen van Docker containers. Deze images zijn rauwe kopieen en kunne gebruikt worden om de hele container op een andere computer the zetten.
+Docker images zijn kopïeen van [Docker containers](#Containers). Deze images zijn rauwe kopieën en kunnen gebruikt worden om de hele container op een andere computer the zetten.
 
 ### Dockerfile
 
@@ -61,5 +61,5 @@ RUN yarn install --production
 
 ### Docker Hub
 
-Docker Hub is een repository voor docker images.
+Docker Hub is een repository voor [Docker images](#Images).
 
