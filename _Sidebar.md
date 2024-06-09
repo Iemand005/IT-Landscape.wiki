@@ -14,6 +14,10 @@
     2. ### [Configuratie](Wordpress#configuratie)
     2. ### [Wordpress gebruiken](Wordpress#wordpress-gebruiken)
 * ## [MongoDB](mongodb)
+    1. ### [Wat is MongoDB?](inleiding-tot-docker)
+    2. ### [Installatie](installatie-van-docker)
+        - #### [Manuele installatie](installatie-van-docker#windows)
+        - #### [Installatie met Docker Compose](installatie-van-docker#mac-os)
 * ## [CI/CD](ci‐cd)
 
 
