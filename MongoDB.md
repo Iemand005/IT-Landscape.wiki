@@ -73,3 +73,7 @@ volumes:
 ```
 
 ## MongoDB beheren
+
+### Een backup maken van je database
+
+Je kan een backup maken met `mongod` of `mongodump`
