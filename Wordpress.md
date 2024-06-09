@@ -19,7 +19,7 @@ mongodb stappen en een beheerderstaak zoals het nemen van ee backup.
 
 1. Maak een nieuwe map aan voor de configuratie van Wordpress. Je mag zelf de naam en locatie kiezen.
 
-2. Maak in deze nieuwe map een nieuw bestand aan genaamd `dockercompose.yaml` en plaats hierin de volgende configuratie:
+2. Maak in deze nieuwe map een nieuw bestand aan genaamd `compose.yaml` en plaats hierin de volgende configuratie:
 
 ```yaml
 services:
