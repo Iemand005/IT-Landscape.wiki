@@ -91,6 +91,10 @@ docker compose up
 
 ## MongoDB beheren
 
+### Starten en stoppen
+
+Dit doe je met de [basiscommando's](basiscommando's)
+
 ### Een backup maken van je database
 
 Je kan een backup maken met `mongod` of `mongodump`
