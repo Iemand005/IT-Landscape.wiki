@@ -2,7 +2,7 @@
 
 Voor het databank gedeelte van IT Landscape gaan jullie via Docker Compose een MongoDB databank opzetten en beheren. Alle stappen die jullie volgen documenteren jullie in de Wiki van jullie Github Project.
 
-## 1. Wat is MongoDB
+## Wat is MongoDB
 
 MongoDB is database software die een vorm van NoSQL (Not only SQL) is.
 
@@ -40,8 +40,18 @@ In BSON zijn deze keys en values aangeduid door de key direct na de type byte en
 
 In BSON word de data structuur afgesloten met nog een null terminator in plaats van een gesloten gekruld haakje `}`
 
-## 2. MongoDB installeren
+## MongoDB installeren
 
+### Vereisten
 
+- [Docker](Docker) met Docker Compose
 
-## 3. MongoDB beheren
+### Installatie instructies
+
+We gaan een MongoDB uitvoeren in een Docker container.
+
+1. Maak een map aan om de configuratie van de container in uit te voeren.
+2. Open deze map in een editor naar keuze. Wij gaan met [Visual Studio Code](https://code.visualstudio.com/) werken.
+3. 
+
+## MongoDB beheren
