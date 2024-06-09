@@ -10,6 +10,8 @@
     4. ### [Dockerfile](Dockerfile)
     5. ### [Docker Compose](Docker-Compose)
 * ## [Wordpress](./Wordpress)
+    1. ### [Wordpress installatie](Wordpress#installatie)
+    2. ### [Ja](Wordpress#ja)
 * ## [MongoDB](./MongoDB)
 * ## [CI/CD](./CI‐CD)
 
