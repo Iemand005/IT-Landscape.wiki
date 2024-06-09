@@ -64,7 +64,7 @@ We gaan een MongoDB uitvoeren in een Docker container.
 
 1. Maak een map aan om de configuratie van de container in uit te voeren.
 2. Open deze map in een editor naar keuze. Wij gaan met [Visual Studio Code](https://code.visualstudio.com/) werken.
-3. Maak een bestand aan `docker-compose.yaml`
+3. Maak een bestand aan `compose.yaml`
 4. Plaats de volgende code in dit bestand:
 
 ```yaml
@@ -82,6 +82,11 @@ services:
 volumes:
   mongodata:
     driver: local
+```
+5. Voer het volgende commando uit in dezelfde map als het `compose.yaml` bestand:
+
+```cmd
+docker compose up
 ```
 
 ## MongoDB beheren
