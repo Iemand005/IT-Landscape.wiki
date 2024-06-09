@@ -4,7 +4,7 @@ Hier zijn enkele commando's die je nodig hebt om met Docker te werken:
 
 ## Images ophalen of maken en verwijderen
 
-### Haal een image op uit een repository als Docker Hub
+### Haal een image op uit een repository als [Docker Hub](Inleiding-tot-Docker#Docker-Hub)
 
 ```cmd
 docker pull <image_naam>
