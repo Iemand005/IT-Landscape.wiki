@@ -56,6 +56,8 @@ volumes:
   db_data:
 ```
 
+Dit is het compose bestand gebruikt bij het opzetten van [Wordpress](Wordpress)
+
 De officiele extensie is `yaml`, maar mensen gebruiken soms ook `yml` omdat Windows lang geleden niet meer dan 3 karakters als extensie kon hebben. het is een beetje gelijk `jpeg` en `jpg`. Beide werken, maar normaal gezien wordt nu de 4 letter variant gebruikt.
 
 ## Hoe voer je Docker Compose uit
