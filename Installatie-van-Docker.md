@@ -94,8 +94,12 @@ Je mag kiezen tussen WSL en Hyper-V om Docker op te installeren. Als het niet ui
 ### Installatie
 
 1. Open `Docker.dmg` en sleep Docker naar de `Applications` map.
+![image](https://github.com/Iemand005/IT-Landscape/assets/65569591/49188c96-16db-415f-a6f1-ac083c770b81)
+
 2. Open Docker in de `Applications` map.
 3. Klik op `Accept` om door te gaan.
+![image](https://github.com/Iemand005/IT-Landscape/assets/65569591/1c95cdf2-69b8-4ff5-89e9-2974a9292456)
+
 4. Kies een van de opties:
     - Use recommended settings (Vereist beheerderswachtwoord).
     - Use advanced settings ([Meer informatie](https://docs.docker.com/desktop/settings/mac/#advanced)).
